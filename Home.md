@@ -14,7 +14,11 @@
 * Actividades logradas: Diseño de nueva interface para el Administrador  y aplicación de Guards de seguridad en la misma, así como también recopilar mas información con un testen Forms  para sacar datos estadísticos  
 
 **Planificación del 13 al 19 de julio 2020**
-* Hito más importante de la semana: Exposición del trabajo al tribunal
+* Hito más importante de la semana: Exposición del trabajo al tribunal, y corrección de todas las observaciones que se determinaron en mi exposición, asi como también continuar con el desarrollo de mi App
 * Actividades logradas: Creación de roles en la aplicación, con sus distintas funcionalidades para cada rol 
+
+**Planificación semana 15**
+**Hito más importante de la semana: Continuar con el desarrollo de la aplicación móvil analizar mucho mas a fondo todas las observaciones que se determinaron en la exposición con mi tribunal para así poder corregirlas y llevarlas a cabo
+**Actividades logradas: aun en proceso 
 
 
